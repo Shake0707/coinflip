@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --gray: #35383F;
+    --white: #ECEDF0;
+    --blue: #1F6FB0;
+    --darkBlue: #404A65;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    min-height: 100vh;
+}
+
+body {
+    background-color: var(--darkBlue);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Kanit", sans-serif;
+    font-weight: 600;
+    color: white;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.title {
+    font-size: 4rem;
+    /* text-shadow: 10px 0px var(--gray); */
+    /* -webkit-text-stroke: 3px var(--gray); */
+}
+
+.subtitle {
+    font-weight: 500;
+    font-size: 1.5rem;
+    margin-top: 1rem;
+}
+
+.coinImages {
+    /* display: flex;
+    flex-direction: column; */
+    gap: 2rem;
+    margin-top: 5rem;
+}
+
+.coin_heads {
+    
+}
+
+.coin_tails {
+    transform: rotateY(100deg);
+} 
+
+.content {
+    font-weight: 500;
+    font-size: 1.5rem;
+    margin-top: 4rem;
+}
+
+.btn {
+    padding: 16px 46px;
+    background-color: var(--blue);
+    border: none;
+    border-radius: 8px;
+
+    font-family: "Kanit", sans-serif;
+    font-weight: 600;
+    font-size: 1.5rem;
+    color: white;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 5rem;
+
+    box-shadow: 0px 8px 0px #185890, 0px 4px 19px 10px var(--gray);
+    transition: all .1s ease-in-out;
+
+    &:active {
+        box-shadow: 0px 4px 0px #185890, 0px 4px 19px 0px var(--gray);
+        transform: translateY(4px);
+    }
+}
